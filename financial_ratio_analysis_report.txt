@@ -1,0 +1,60 @@
+=== COMPREHENSIVE FINANCIAL RATIO ANALYSIS REPORT ===
+
+Report Date: 2025-08-19
+Companies Analyzed: 5
+Analysis Period: 3 Years (2022-2024)
+
+EXECUTIVE SUMMARY:
+- Financial health scores range from 70.0 to 87.0
+- Average current ratio across companies: 1.19
+- Average ROE across companies: 25.3%
+- Industry representation: Technology, Manufacturing, Retail, Healthcare, Utilities
+
+
+TECHGIANT CORP:
+- Overall Score: 83.0/100 (Good)
+- Liquidity: Current Ratio 0.92, Quick Ratio 0.88
+- Profitability: ROE 15.2%, Net Margin 12.8%
+- Leverage: D/E 0.15, Interest Coverage 13.4x
+- Efficiency: Asset Turnover 0.85, Cash Cycle -154 days
+
+MANUFACTURECO INC:
+- Overall Score: 72.0/100 (Good)
+- Liquidity: Current Ratio 1.34, Quick Ratio 1.12
+- Profitability: ROE 13.2%, Net Margin 4.8%
+- Leverage: D/E 1.25, Interest Coverage 25.7x
+- Efficiency: Asset Turnover 1.02, Cash Cycle 15 days
+
+RETAILCHAIN LTD:
+- Overall Score: 70.0/100 (Good)
+- Liquidity: Current Ratio 1.07, Quick Ratio 0.78
+- Profitability: ROE 56.4%, Net Margin 4.4%
+- Leverage: D/E 2.93, Interest Coverage 17.2x
+- Efficiency: Asset Turnover 2.49, Cash Cycle 9 days
+
+HEALTHCAREPLUS:
+- Overall Score: 87.0/100 (Excellent)
+- Liquidity: Current Ratio 1.00, Quick Ratio 0.73
+- Profitability: ROE 26.0%, Net Margin 12.8%
+- Leverage: D/E 0.52, Interest Coverage 39.0x
+- Efficiency: Asset Turnover 1.10, Cash Cycle 14 days
+
+UTILITIESPOWER:
+- Overall Score: 84.0/100 (Good)
+- Liquidity: Current Ratio 1.63, Quick Ratio 1.19
+- Profitability: ROE 15.5%, Net Margin 10.0%
+- Leverage: D/E 1.71, Interest Coverage 23.5x
+- Efficiency: Asset Turnover 0.48, Cash Cycle 105 days
+
+KEY FINDINGS:
+- 5 companies show strong financial health
+- Technology companies demonstrate higher profitability margins
+- Manufacturing companies show moderate leverage levels
+- Retail companies exhibit high asset turnover efficiency
+
+RECOMMENDATIONS:
+- Monitor liquidity ratios for companies below 1.5 current ratio
+- Focus on improving profitability for companies with ROE below 10%
+- Consider debt reduction for companies with D/E above 1.0
+- Optimize working capital for companies with cash cycles above 90 days
+- Implement industry benchmarking for ongoing performance assessment
